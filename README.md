@@ -10,6 +10,15 @@ Naxat Soft, 1994).
 **Found a bug?** [Report it](../../issues/new/choose): untranslated text, typos, overflow, crashes. Attaching a savestate
 helps most.
 
+## Screenshots
+
+<p>
+  <img src="docs/screenshots/01-mode-select.png" alt="Mode select" width="49%">
+  <img src="docs/screenshots/02-settings.png" alt="Settings" width="49%">
+  <img src="docs/screenshots/03-game.png" alt="Game" width="49%">
+  <img src="docs/screenshots/04-award.png" alt="Award" width="49%">
+</p>
+
 ## Translation status
 
 Same for the English and Vietnamese patches.
